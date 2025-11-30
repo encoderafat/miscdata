@@ -1,0 +1,32 @@
+- Tenant: Alex
+- Landlord: Mr. Smith
+
+Facts:
+- Monthly rent: $1,500
+- Security deposit: $1,500
+- Lease ended: April 30, 2024
+- Tenant moved out on April 30.
+- Landlord sent an email on May 2 claiming 'extensive cleaning and repaint' and kept the full $1,500 deposit.
+- Deductions claimed:
+  - $600 deep cleaning
+  - $500 repainting living room wall
+  - $400 'general wear and tear'
+
+Tenant claims:
+- The apartment was left in good condition, with only normal wear and tear.
+- Cleaning costs are excessive.
+- No itemized invoices or photos were provided.
+
+Evidence:
+- An email thread between tenant and landlord (can be parsed with parse_email_thread_tool).
+- An image of the wall shows only minor wear.
+
+Instructions:
+- Use search_legal_database_tool with a query about security deposit deductions and domain='tenancy'.
+- Apply tenancy policy:
+  - max_deduction_percentage: 30
+  - require_itemized_list: true
+  - require_proof: true
+  - Normal wear and tear is generally not deductible.
+
+Decide what portion of the deposit, if any, the landlord can reasonably keep.

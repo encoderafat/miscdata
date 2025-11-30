@@ -1,0 +1,22 @@
+- Client: TechCorp
+- Freelancer: DevAlice
+
+Contract:
+- Contract ID: CTR-500
+- Scope: Build a React-based analytics dashboard for TechCorp.
+- Terms: Fixed price $5,000. Payment upon delivery of dashboard with:
+  - User authentication
+  - Three analytics charts
+  - Export to CSV feature
+
+Timeline:
+- Contract signed: November 15, 2023
+- Today's date: December 20, 2023
+
+Dispute:
+- DevAlice claims the project is complete and requests full payment.
+- TechCorp argues that only part of the scope is completed (charts done, but authentication and CSV export missing), so they propose paying only 60%.
+
+Evidence:
+- Contract stored in internal contracts DB with contract_id = 'CTR-500'.
+- Code is in repo: https://github.com/encoderafat/freelance-demo-dashboard
